@@ -26,6 +26,9 @@
 		"url": "https://github.com/CodeStitchOfficial/Intermediate-Website-Kit-LESS/issues"
 	},
 	"homepage": "https://github.com/CodeStitchOfficial/Intermediate-Website-Kit-LESS#readme",
+	"engines": {
+		"node": ">=20.0.0"
+	},
 	"dependencies": {
 		"@11ty/eleventy": "^3.1.7",
 		"@codestitchofficial/eleventy-plugin-minify": "^1.1.3",
