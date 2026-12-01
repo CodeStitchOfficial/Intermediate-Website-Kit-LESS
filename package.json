@@ -27,7 +27,7 @@
 	},
 	"homepage": "https://github.com/CodeStitchOfficial/Intermediate-Website-Kit-LESS#readme",
 	"engines": {
-		"node": ">=20.20.2"
+		"node": ">=20.0.0"
 	},
 	"dependencies": {
 		"@11ty/eleventy": "^3.1.7",
@@ -38,12 +38,14 @@
 		"codestitch-sharp-image-automation": "^0.6.0",
 		"cross-env": "^10.1.0",
 		"cssnano": "^7.1.9",
-		"decap-server": "^3.11.6",
 		"esbuild": "^0.28.2",
 		"glob": "^13.0.6",
 		"less": "^4.9.1",
 		"netlify-plugin-cache": "^1.0.3",
 		"npm-run-all2": "^5.0.2",
 		"postcss": "^8.5.32"
+	},
+	"devDependencies": {
+		"decap-server": "^3.11.6"
 	}
 }
