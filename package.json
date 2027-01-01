@@ -39,11 +39,11 @@
 		"cross-env": "^10.1.0",
 		"cssnano": "^7.1.9",
 		"esbuild": "^0.28.2",
-		"glob": "^14.0.6",
+		"glob": "^14.0.9",
 		"less": "^4.9.1",
 		"netlify-plugin-cache": "^1.0.3",
 		"npm-run-all2": "^5.0.2",
-		"postcss": "^8.5.32"
+		"postcss": "^8.5.35"
 	},
 	"devDependencies": {
 		"decap-server": "^3.11.6"
